@@ -9,15 +9,14 @@ it does not ask for your email address, phone number, contacts, photos or precis
 
 As soon as the game starts, before you press SIGN IN, the Unity engine it is built with exchanges a
 small amount of technical data with Unity Technologies over the internet. This includes your IP
-address. The game adds nothing to it, and the names below are not part of it.
+address. The game adds nothing to it, and the player name below is not part of it.
 
 When you press SIGN IN, the game connects to Unity Gaming Services, run by Unity Technologies, which
 let two players find each other and play. They receive:
 
-- **The name you type.** Everyone looking at the lobby list or in your lobby can see it. Please do
-  not use your real name.
-- **The lobby name you type, if you create a lobby.** Everyone looking at the list can see it, unless
-  you mark the lobby as private.
+- **A player name the game makes up**, such as Player708, new each time the game starts. The other player
+  sees it. If you create a lobby, the lobby is named after it, and everyone looking at the lobby list can
+  see that, unless you mark the lobby as private. You cannot type a name of your own.
 - **A random player ID**, made by Unity's sign-in service, so the services can tell players apart.
 - **Your IP address**, which any internet connection needs. Unity's services can derive an approximate
   location from it.
@@ -40,8 +39,8 @@ ID itself stays with Unity's sign-in service until it is deleted.
 
 ## Having your data deleted
 
-Write to the developer's email address shown on the game's Google Play page, with the player name you
-used and roughly when you played. Uninstalling the game removes everything it stored on your device.
+Write to the developer's email address shown on the game's Google Play page, with the player name
+shown on the sign-in screen, such as Player708, and roughly when you played. Uninstalling the game removes everything it stored on your device.
 
 ## Children
 
