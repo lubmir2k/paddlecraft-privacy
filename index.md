@@ -7,6 +7,10 @@ it does not ask for your email address, phone number, contacts, photos or precis
 
 ## What is sent, and why
 
+As soon as the game starts, before you press SIGN IN, the Unity engine it is built with exchanges a
+small amount of technical data with Unity Technologies over the internet. This includes your IP
+address. The game adds nothing to it, and the names below are not part of it.
+
 When you press SIGN IN, the game connects to Unity Gaming Services, run by Unity Technologies, which
 let two players find each other and play. They receive:
 
@@ -24,7 +28,8 @@ The moves you make in a game travel through Unity's relay servers to the other p
 
 ## Who receives it
 
-The other players, as described above, and Unity Technologies as the operator of the services. It is
+The other players, as described above, and Unity Technologies as the operator of the services
+and the maker of the engine. It is
 not sold and not used for advertising. Unity's own policy: https://unity.com/legal/privacy-policy
 
 ## How long it is kept
