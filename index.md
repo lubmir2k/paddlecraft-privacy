@@ -1,6 +1,6 @@
 # PaddleCraft privacy policy
 
-Last changed: 25 December 2026
+Last changed: 27 December 2026
 
 PaddleCraft is an online game for two players. It has no ads, no purchases and no registration, and
 it does not ask for your email address, phone number, contacts, photos or precise location.
@@ -14,10 +14,11 @@ address. The game adds nothing to it, and the player name below is not part of i
 When you press SIGN IN, the game connects to Unity Gaming Services, run by Unity Technologies, which
 let two players find each other and play. They receive:
 
-- **A player name the game makes up**, such as Player708, new each time the game starts. The other player
-  sees it. If you create a lobby, the lobby is named after it, and everyone looking at the lobby list can
+- **A player name the game makes up**, such as Player708. The game keeps it on your device, so you have
+  the same one each time. The other player sees it. If you create a lobby, the lobby is named after it, and everyone looking at the lobby list can
   see that, unless you mark the lobby as private. You cannot type a name of your own.
-- **A random player ID**, made by Unity's sign-in service, so the services can tell players apart.
+- **A random player ID**, made by Unity's sign-in service, so the services can tell players apart. The
+  game shows you yours under the list of open lobbies, after you press SIGN IN.
 - **Your IP address**, which any internet connection needs. Unity's services can derive an approximate
   location from it.
 - **Technical data about the connection**, such as its performance and errors, which Unity uses to run
@@ -39,8 +40,13 @@ ID itself stays with Unity's sign-in service until it is deleted.
 
 ## Having your data deleted
 
-Write to the developer's email address shown on the game's Google Play page, with the player name
-shown on the sign-in screen, such as Player708, and roughly when you played. Uninstalling the game removes everything it stored on your device.
+Write to the developer's email address shown on the game's Google Play page, with your player ID. The
+game shows it under the list of open lobbies, after you press SIGN IN, with a COPY button beside it. Your
+player name is not enough: other players can have the same one. If you cannot see the ID because your
+version is older, update the game first. Do this before you uninstall the game: the ID cannot be looked up
+without it.
+
+Uninstalling the game removes everything it stored on your device.
 
 ## Children
 
